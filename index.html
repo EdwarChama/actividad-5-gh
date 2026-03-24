@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mi Currículum</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+            margin: 0;
+            padding: 0;
+        }
+
+        header {
+            background: linear-gradient(135deg, #1e3c72, #2a5298);
+            color: white;
+            text-align: center;
+            padding: 1.5em 0;
+            font-size: 1.5rem;
+            letter-spacing: 1px;
+        }
+
+        header h1 {
+            color: white;
+        }
+
+        section {
+            max-width: 800px;
+            margin: 20px auto;
+            padding: 20px;
+            background-color: #ffffff;
+            border-radius: 12px;
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+        }
+
+        h1,
+        h2 {
+            color: #1e3c72;
+        }
+
+        .info {
+            display: flex;
+            justify-content: space-between;
+            margin-bottom: 20px;
+            gap: 10px;
+        }
+
+        .info div {
+            flex: 1;
+            padding: 15px;
+            border-radius: 10px;
+            color: #033;
+            font-weight: bold;
+            transition: transform 0.2s, box-shadow 0.2s;
+        }
+
+        .info div:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 6px 15px rgba(0, 0, 0, 0.2);
+        }
+
+        .profile-pic {
+            width: 140px;
+            height: 140px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 4px solid #4facfe;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+            margin-right: 20px;
+        }
+
+        @media screen and (max-width: 600px) {
+            .info {
+                flex-direction: column;
+            }
+
+            .profile-pic {
+                margin-right: 0;
+                margin-bottom: 10px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <h1>Mi Currículum</h1>
+    </header>
+
+    <section>
+        <div style="text-align: center;">
+            <img class="profile-pic" src="img/foto.png" alt="Foto de perfil">
+        </div>
+    </section>
+
+    <section>
+        <h2>Datos Personales</h2>
+        <div class="info">
+            <div>
+                <h3>Nombre</h3>
+                <p>Edwar Chamalé</p>
+            </div>
+            <div>
+                <h3>Correo Electrónico</h3>
+                <p>edwar.chamale@galileo.edu</p>
+            </div>
+            <div>
+                <h3>Teléfono</h3>
+                <p>+502 4796-8665</p>
+            </div>
+        </div>
+    </section>
+
+    <section>
+        <h2>Experiencia Laboral</h2>
+        <div>
+            <h3>Técnico en Instalaciones</h3>
+            <p>Ingeniería Avanzada - Guatemala, Guatemala | 10/03/2025 - 01/04/2026</p>
+            <ul>
+                <li>Instalación de cableado de red y telefonía</li>
+                <li>Mantenimiento a plantas telefónicas, limpieza externa e interna y respaldos</li>
+                <li>Configuración de telefonía ip</li>
+                <li>Solución de fallas en conexiones de red.</li>
+            </ul>
+        </div>
+        <hr>
+        <div>
+            <h3>Desarrollador Backend (Prácticas)</h3>
+            <p>Is4tech - Guatemala, Guatemala | 20/08/2024 - 24/10/2024</p>
+            <ul>
+                <li>Creación de APIs en Java y Spring Boot.</li>
+                <li>Despliegue y gestión de aplicaciones y bases de datos en AWS EC2.</li>
+                <li>Creación y gestión de contenedores en Docker para aplicaciones y bases de datos.</li>
+                <li>Generación de documentos interactiva de APIs utilizando Swagger</li>
+            </ul>
+        </div>
+    </section>
+
+    <section>
+        <h2>Educación</h2>
+        <div>
+            <h3>Grado Universitario</h3>
+            <p>Universidad Galileo - Guatemala, Guatemala | 16/01/2026 - Presente</p>
+            <p>Técnico en Desarrollo de Software</p>
+            <hr>
+            <h3>Grado Diversificado</h3>
+            <p>Fundación Kinal - Guatemala, Guatemala | 10/01/2022 - 24/10/2024</p>
+            <p>Perito en Computación</p>
+        </div>
+    </section>
+</body>
+
+</html>
